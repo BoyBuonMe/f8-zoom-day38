@@ -1,0 +1,35 @@
+body {
+  height: calc(100vh - 20px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #ccc;
+}
+
+.wrapper {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+  background: #ccc;
+  padding: 50px;
+  border-radius: 10px;
+  border: 1px solid #eee;
+  position: relative;
+}
+
+.input {
+  margin-bottom: 15px;
+}
+
+button {
+  padding: 10px;
+  margin-right: 10px;
+}
+
+.renderValue {
+  position: absolute;
+  right: 200px;
+  bottom: 20px;
+  display: flex;
+  flex-direction: column;
+}
